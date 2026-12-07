@@ -348,7 +348,7 @@ function CommunityReports({ restaurantId }) {
         <>
           {!canWrite && (
             <div className="community-reports__notice">
-              <p>Sign in to share an observation or manage your own reports.</p>
+              <p>Sign up to share an observation or manage your own reports.</p>
               <button
                 className="community-reports__button"
                 type="button"

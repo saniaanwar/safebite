@@ -72,7 +72,7 @@ function GroceryListPage() {
     if (!user) {
       return (
         <div className="grocery-page__signin">
-          <p>Want to create your own grocery list? Sign in!</p>
+          <p>Want to create your own grocery list? Sign up to get started!</p>
           <button type="button" onClick={() => openAuth("login")}>
             Sign in
           </button>

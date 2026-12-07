@@ -77,10 +77,10 @@ function Navbar() {
           <>
             <button
               type="button"
-              onClick={() => openAuth("login")}
+              onClick={() => openAuth("register")}
               disabled={working}
             >
-              Sign in
+              Sign up
             </button>
           </>
         )}

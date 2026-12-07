@@ -75,7 +75,7 @@ function AuthDialog() {
           type="button"
           onClick={closeAuth}
           disabled={working}
-          aria-label="Close sign-in form"
+          aria-label="Close"
         >
           ×
         </button>
