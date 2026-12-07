@@ -73,8 +73,8 @@ function GroceryListPage() {
       return (
         <div className="grocery-page__signin">
           <p>Want to create your own grocery list? Sign up to get started!</p>
-          <button type="button" onClick={() => openAuth("login")}>
-            Sign in
+          <button type="button" onClick={() => openAuth("register")}>
+            Sign up
           </button>
         </div>
       );

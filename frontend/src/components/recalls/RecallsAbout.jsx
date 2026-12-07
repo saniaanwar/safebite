@@ -33,7 +33,7 @@ function RecallsAbout() {
         <li>
           <h3>Check your groceries</h3>
           <p>
-            Sign in to create your own grocery list. Items that match a recall
+            Sign up to create your own grocery list. Items that match a recall
             are flagged so you know what to throw away or return.
           </p>
         </li>

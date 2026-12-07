@@ -352,10 +352,10 @@ function CommunityReports({ restaurantId }) {
               <button
                 className="community-reports__button"
                 type="button"
-                onClick={() => openAuth("login")}
+                onClick={() => openAuth("register")}
                 disabled={authLoading || authWorking}
               >
-                Sign in
+                Sign up
               </button>
             </div>
           )}
