@@ -23,50 +23,6 @@
     0 0 30px rgba(0, 0, 0, 0.6);
 }
 
-.home-sections {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
-  gap: 2rem;
-  max-width: 72rem;
-  margin: 0 auto;
-  padding: clamp(3rem, 8vw, 6rem) clamp(1rem, 4vw, 3rem);
-}
-
-.home-section {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 1rem;
-  text-align: center;
-}
-
-.home-section h2 {
-  margin: 0;
-  font-size: 2.25rem;
-  font-weight: 700;
-}
-
-.home-button {
-  margin-top: auto;
-  padding: 0.75rem 1.5rem;
-  font-weight: 700;
-  color: white;
-  text-decoration: none;
-  background: var(--green);
-  border-radius: 999px;
-}
-
-.home-button:hover {
-  background: #255638;
-}
-
-.home-intro {
-  max-width: 60rem;
-  margin: 0 auto;
-  padding: clamp(2.5rem, 6vw, 4rem) clamp(1rem, 4vw, 3rem) 0;
-  text-align: center;
-}
-
 /* intro and tagline */
 
 .home-intro {
@@ -89,5 +45,14 @@
   font-size: 1.3rem;
   font-weight: 700;
   color: var(--green);
-  font-style: bold;
+}
+
+.home-about {
+  width: 100%;
+  max-width: 76rem;
+  margin: 0 auto;
+  padding: 2rem clamp(1rem, 4vw, 3rem) 4rem;
+  color: var(--ink, #2b2420);
+  line-height: 1.6;
+  overflow-wrap: anywhere;
 }

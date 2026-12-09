@@ -1,6 +1,7 @@
-import { Link } from "react-router-dom";
 import SiteFooter from "./SiteFooter.jsx";
 import "./Home.css";
+import RecallsAbout from "./recalls/RecallsAbout.jsx";
+import RestaurantAbout from "./inspections/RestaurantAbout.jsx";
 
 function Home() {
   return (
@@ -25,20 +26,9 @@ function Home() {
           </p>
         </section>
 
-        <div className="home-sections">
-          <section className="home-section">
-            <h2>Food Recalls</h2>
-            <Link to="/recalls" className="home-button">
-              View food recalls
-            </Link>
-          </section>
-
-          <section className="home-section">
-            <h2>Restaurant Inspections</h2>
-            <Link to="/restaurants" className="home-button">
-              View restaurant inspections
-            </Link>
-          </section>
+        <div className="home-about">
+          <RecallsAbout />
+          <RestaurantAbout />
         </div>
       </main>
 
