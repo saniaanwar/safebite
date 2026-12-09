@@ -53,7 +53,9 @@ function GroceryItem({ item, onUpdate, onDelete, onShowRecalls }) {
   }
 
   return (
-    <li className={`grocery-item${recalled ? " grocery-item--recalled" : ""}`}>
+    <li
+      className={`grocery-item ${recalled ? "grocery-item--recalled" : "grocery-item--safe"}`}
+    >
       {editing ? (
         <form className="grocery-item__edit" onSubmit={handleSave}>
           <label htmlFor={inputId} className="grocery-item__label">
@@ -77,7 +79,7 @@ function GroceryItem({ item, onUpdate, onDelete, onShowRecalls }) {
         <>
           <span className="grocery-item__name">{item.name}</span>
 
-          {recalled && (
+          {recalled ? (
             <button
               type="button"
               className="grocery-item__badge"
@@ -85,6 +87,8 @@ function GroceryItem({ item, onUpdate, onDelete, onShowRecalls }) {
             >
               Recalled ({item.recalls.length})
             </button>
+          ) : (
+            <span className="grocery-item__safe">No active recalls</span>
           )}
 
           <div className="grocery-item__actions">

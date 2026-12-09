@@ -10,9 +10,20 @@
   border-radius: 12px;
 }
 
+.grocery-item--safe {
+  background: #e3f0e7;
+  border-color: var(--green);
+}
+
 .grocery-item--recalled {
-  border-left-color: #b3261e;
-  background: #fff7f6;
+  background: #fbe4e2;
+  border-color: #b3261e;
+}
+
+.grocery-item__safe {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--green);
 }
 
 .grocery-item__name {
@@ -26,8 +37,8 @@
   font: inherit;
   font-size: 0.85rem;
   font-weight: 700;
-  color: #8f1d17;
-  background: #fbe4e2;
+  color: white;
+  background: #b3261e;
   border: none;
   border-radius: 999px;
   cursor: pointer;
