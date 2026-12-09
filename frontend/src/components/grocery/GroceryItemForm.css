@@ -13,7 +13,7 @@
   gap: 0.5rem;
 }
 
-.grocery-form__row input {
+.grocery-form__row select {
   flex: 1;
   min-width: 0;
   padding: 0.75rem 1rem;
@@ -23,7 +23,7 @@
   border-radius: 999px;
 }
 
-.grocery-form__row input:focus {
+.grocery-form__row select:focus {
   border-color: var(--green);
   outline: none;
 }

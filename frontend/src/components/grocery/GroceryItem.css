@@ -82,7 +82,7 @@
   clip: rect(0 0 0 0);
 }
 
-.grocery-item__edit input {
+.grocery-item__edit select {
   flex: 1;
   min-width: 8rem;
   padding: 0.5rem 0.9rem;

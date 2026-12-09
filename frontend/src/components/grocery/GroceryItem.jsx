@@ -1,6 +1,7 @@
 import { useState } from "react";
 import PropTypes from "prop-types";
 import "./GroceryItem.css";
+import ProductSelect from "./ProductSelect.jsx";
 
 function GroceryItem({ item, onUpdate, onDelete, onShowRecalls }) {
   const [editing, setEditing] = useState(false);
@@ -12,10 +13,8 @@ function GroceryItem({ item, onUpdate, onDelete, onShowRecalls }) {
 
   async function handleSave(event) {
     event.preventDefault();
-    const trimmed = name.trim();
-
-    if (trimmed.length < 2) {
-      setError("Enter at least 2 characters.");
+    if (!name) {
+      setError("Choose a product.");
       return;
     }
 
@@ -23,7 +22,7 @@ function GroceryItem({ item, onUpdate, onDelete, onShowRecalls }) {
     setError("");
 
     try {
-      await onUpdate(item._id, trimmed);
+      await onUpdate(item._id, name);
       setEditing(false);
     } catch (err) {
       setError(err.message);
@@ -59,14 +58,13 @@ function GroceryItem({ item, onUpdate, onDelete, onShowRecalls }) {
       {editing ? (
         <form className="grocery-item__edit" onSubmit={handleSave}>
           <label htmlFor={inputId} className="grocery-item__label">
-            Edit item name
+            Choose a new item
           </label>
-          <input
+          <ProductSelect
             id={inputId}
-            type="text"
             value={name}
-            onChange={(event) => setName(event.target.value)}
-            maxLength={60}
+            onChange={setName}
+            disabled={busy}
           />
           <button type="submit" disabled={busy}>
             Save
