@@ -42,8 +42,29 @@
   .recalls-grid {
     grid-template-columns: 1fr;
   }
+}
 
-  .grocery-cta {
-    align-items: flex-start;
-  }
+.recalls-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 1rem 0 0;
+  padding: 0.5rem 1rem;
+  border: 2px solid var(--green);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--green);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.recalls-back:hover {
+  background: var(--green);
+  color: white;
+}
+
+.recalls-back:focus-visible {
+  outline: 3px solid var(--orange);
+  outline-offset: 3px;
 }

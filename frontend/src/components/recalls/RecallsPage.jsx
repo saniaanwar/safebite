@@ -80,6 +80,19 @@ function RecallsPage() {
             onSelect={handleCategory}
           />
 
+          {category && (
+            <button
+              type="button"
+              className="recalls-back"
+              onClick={() => {
+                handleCategory("");
+                document.getElementById("recall-search")?.focus();
+              }}
+            >
+              <span aria-hidden="true">←</span> Back to all recalls
+            </button>
+          )}
+
           <div className="recalls-toolbar">
             <SearchBar onSearch={handleSearch} />
             <GroceryListButton />
@@ -90,7 +103,11 @@ function RecallsPage() {
             <p className="recalls-message">Loading recalls . . .</p>
           )}
           {!error && !loading && recalls.length === 0 && (
-            <p className="recalls-message">No recalls match your search.</p>
+            <p className="recalls-message">
+              {category
+                ? `No ${category} recalls match your search. Go back to all recalls to search every category.`
+                : "No recalls match your search."}
+            </p>
           )}
 
           {!error && !loading && recalls.length > 0 && (
