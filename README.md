@@ -6,7 +6,8 @@ A full-stack food safety application created for CS 5610: Web Development at Nor
 
 SafeBite helps home cooks and people who eat out check whether the groceries they buy have been recalled and how Boston restaurants performed on their health inspections.
 
-**Live Site:** [SafeBite](https://safebite-eupn.onrender.com)
+**Old Site:** [SafeBite](https://safebite-eupn.onrender.com)
+**Updated Site:** [SafeBite New Version](https://safebite-final-project.onrender.com)
 **Repository:** [saniaanwar/safebite](https://github.com/saniaanwar/safebite)
 **Course Page:** [CS 5610 — Web Development](https://johnguerra.co/classes/webDevelopment_online_fall_2026/)
 
