@@ -13,7 +13,7 @@ function ProductSelect({ id, value, onChange, disabled }) {
       <option value="">Choose a product</option>
       {Object.entries(GROCERY_PRODUCTS).map(([category, products]) => (
         <optgroup key={category} label={category}>
-          {products.map((product) => (
+          {Object.keys(products).map((product) => (
             <option key={product} value={product}>
               {product}
             </option>

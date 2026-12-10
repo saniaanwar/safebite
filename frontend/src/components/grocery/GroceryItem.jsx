@@ -2,6 +2,7 @@ import { useState } from "react";
 import PropTypes from "prop-types";
 import "./GroceryItem.css";
 import ProductSelect from "./ProductSelect.jsx";
+import { PRODUCT_EMOJI } from "./products.js";
 
 function GroceryItem({ item, onUpdate, onDelete, onShowRecalls }) {
   const [editing, setEditing] = useState(false);
@@ -75,6 +76,9 @@ function GroceryItem({ item, onUpdate, onDelete, onShowRecalls }) {
         </form>
       ) : (
         <>
+          <span className="grocery-item__emoji" aria-hidden="true">
+            {PRODUCT_EMOJI[item.name] ?? "🛒"}
+          </span>
           <span className="grocery-item__name">{item.name}</span>
 
           {recalled ? (
