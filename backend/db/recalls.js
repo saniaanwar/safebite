@@ -19,6 +19,7 @@ export async function listRecalls({
   category = "",
   classification = "",
   status = "",
+  archived = false,
   page = 1,
   pageSize = 8,
 } = {}) {
@@ -41,8 +42,12 @@ export async function listRecalls({
     matches.classification = classification;
   }
 
+  // archived section for terminated recalls
+  // default view for all the other recalls
   if (status) {
     matches.status = status;
+  } else {
+    matches.status = archived ? "Terminated" : { $ne: "Terminated" };
   }
 
   const collection = db.collection("recalls");

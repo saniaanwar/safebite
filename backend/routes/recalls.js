@@ -24,12 +24,21 @@ router.get("/", async (req, res) => {
     category = "",
     classification = "",
     status = "",
+    archived = "false",
     page = "1",
     pageSize = "10",
   } = req.query;
 
   // rejects repeated/non-text query values
-  const values = [search, category, classification, status, page, pageSize];
+  const values = [
+    search,
+    category,
+    classification,
+    status,
+    archived,
+    page,
+    pageSize,
+  ];
 
   if (values.some((value) => typeof value !== "string")) {
     return res.status(400).json({
@@ -62,6 +71,10 @@ router.get("/", async (req, res) => {
     });
   }
 
+  if (archived !== "true" && archived !== "false") {
+    return res.status(400).json({ error: "archived must be true or false." });
+  }
+
   const pageNumber = Number(page);
   const pageSizeNumber = Number(pageSize);
 
@@ -81,6 +94,7 @@ router.get("/", async (req, res) => {
   const data = await listRecalls({
     search: search.trim(),
     ...filters,
+    archived: archived === "true",
     page: pageNumber,
     pageSize: pageSizeNumber,
   });
