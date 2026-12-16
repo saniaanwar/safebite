@@ -88,7 +88,9 @@ function RestaurantResults({
       </p>
 
       <p>Health grades use the latest inspection’s fictional violation points. A: 0–13, B: 14–27, C: 28 or more.</p>
-
+      {/* I like how you added health grades. It lets users get a quick overview of the results of inspections at a restaurant.
+      A user can view the inspections and community reports if they want to see in more detail about a restaurant. But if a user
+      doesn't want to go through inspections and reports, they can just easily look at the health grade. */}
       <div className="restaurant-results__sort-summary">
         <p id="restaurant-sort-summary" role="status">
           {sortSummary}
@@ -198,7 +200,10 @@ function RestaurantResults({
                 );
               })}
 
-              <th scope="col">Street address</th>
+              <th scope="col">Street address</th> 
+              {/* I like how you added the street address of the restaurant as well. I didn't think about how there can be multiple 
+              restaurants with the same name in the same neighborhood. This is a good addition and helps users go to the correct
+              location since they would want to go to the location that passed inspections. */}
               <th scope="col">Health grade</th>
               <th scope="col">Details</th>
             </tr>
